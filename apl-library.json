@@ -1,20 +1,20 @@
 {
-  "name": "coherent_licensed",
-  "package": "coherent.licensed",
-  "version": "1.0.0",
-  "title": "مكتبة coherent_licensed — مكتبة coherent للغة APL للغة APL",
-  "description": "مكتبة coherent للغة APL. كلمات عربية للغة APL تلف حزمة coherent.",
-  "entry": "coherent_licensed_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coherent.licensed"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coherent_licensed"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coherent_licensed"
+ "name": "coherent_licensed",
+ "package": "coherent.licensed",
+ "version": "1.0.0",
+ "title": "مكتبة coherent_licensed للغة APL",
+ "description": "مكتبة coherent للغة APL. كلمات عربية للغة APL تلف حزمة coherent.",
+ "entry": "coherent_licensed_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coherent.licensed"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coherent_licensed"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coherent_licensed"
 }
